@@ -5,16 +5,14 @@
 
 <h1 align="center">Bosch Home Comfort Group<br>API Documentation</h1>
 
-
 <p align="center">
-  <a href="CONTRIBUTING.md">Contribute</a> ·
-  <a href="https://github.com/bosch-home-comfort/api-docs/discussions">Discussions</a> ·
-  <a href="SECURITY.md">Security</a> ·
-  <a href="https://www.bosch-homecomfort.com/global/en/imprint/">Legal Notice</a>
+  <a href="https://developer.bosch-homecomfortgroup.com/">Developer Portal</a> ·
+  <a href="#specifications">OpenAPI Specifications</a> ·
+  <a href="https://github.com/bosch-home-comfort/api-docs/discussions">Discussions</a>
 </p>
 
 <p align="center">
-  This repository contains the public OpenAPI documentation for the Bosch Home Comfort Group.<br>
+  This repository contains the OpenAPI specifications for the Bosch Home Comfort Group.<br>
 </p>
 
 <p align="center">
@@ -26,11 +24,11 @@
 
 ---
 
-# About
+## About
 
-This repository contains API documentation for products from several brands of the Bosch Home Comfort Group.
-API availability varies by brand and product.
-[Browse the documentation](/docs) to find the APIs that apply to your system.
+This repository contains the public [OpenAPI specifications](openapi/README.md) for products from several brands of the Bosch Home Comfort Group. API features and availability varies by brand and product.
+
+Visit the [Developer Portal](https://developer.bosch-homecomfortgroup.com/) for documentation, guides, product compatibility and API key management.
 
 ## Contributing
 
